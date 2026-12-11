@@ -1,0 +1,5 @@
+# Resultados que se vuelven a generar con "uv run animar.py"
+datos/
+*.mp4
+muestra_*.png
+__pycache__/
